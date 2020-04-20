@@ -1,0 +1,27 @@
+### Serial port connections Panologic G2's micro HDMI port
+
+The DDC port on the micro HDMI port can be used for a serial port.  This
+leaves the DVI port available for a display if needed. 
+
+| HDMI Signal | Pin   | Serial signal | FPGA Pin |
+| ----------- | ----- | ------------- | -------- |
+| DDC SCL     |  15   |   PC -> Pano  |  AA21    |
+| DDC SDA     |  16   |   Pano -> PC  |  AB19    |
+| Ground      |  17   |   Ground      |          |
+
+An 5 volt compatible serial port adapter is  required. One such cable is a FTDI [TTL-232R-3V3](https://www.digikey.com/product-detail/en/ftdi-future-technology-devices-international-ltd/TTL-232R-3V3/768-1015-ND/1836393).
+
+One way to connect the serial port adapter to the micro HDMI is to use an micro HDMI to HDMI cable and a HDMI breakout 
+board.  This should be easy to wire and physically robust.
+
+![](https://github.com/skiphansen/fpga_test_soc/blob/master/fpga/panologic_g2/assets/micro_hdmi_cable.png) 
+
+![](https://github.com/skiphansen/fpga_test_soc/blob/master/fpga/panologic_g2/assets/hdmi_adapter.png) 
+
+[Adafruit](https://www.adafruit.com/product/3121) has an inexpensive breakout 
+board that looks like it would be perfect.
+
+Here's another inexpensive [possibility](https://www.ebay.com/itm/Micro-Mini-HDMI-Male-Connector-Plug-Breakout-Board-19P-Solder-Pad-Pack-of-2/303360754286).
+
+![](https://github.com/skiphansen/fpga_test_soc/blob/master/fpga/panologic_g2/assets/micro_hdmi_plug.png) 
+
