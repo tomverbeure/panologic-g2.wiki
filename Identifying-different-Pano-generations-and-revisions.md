@@ -1,12 +1,12 @@
 ## Differences between generations
 The first generation (G1) Pano was based on the largest Xilinx Spartan-3E 
-family chip and supports a single VGA monitor, 3 high speed (2.0) USB ports, 10BASE-T/100BASE-T Ethernet 
+family chip and supports a single VGA monitor, 3 high speed (2.0) USB ports, 10BASE-T/100BASE-T Ethernet, 
 audio input, and audio output.
 
 ![](https://raw.githubusercontent.com/skiphansen/pano_blocks/master/assets/panog1.png)
 
 The second generation (G2) supported two monitors, 4 high speed (2.0) USB ports, gigabit Ethernet,
-and audio output (audio input is not supported).  
+and audio output.  The second generation does not have an audio input.
 
 [![](https://raw.githubusercontent.com/skiphansen/pano_blocks/master/assets/panog2_small.png)](https://raw.githubusercontent.com/skiphansen/pano_blocks/master/assets/panog2.png)
 
