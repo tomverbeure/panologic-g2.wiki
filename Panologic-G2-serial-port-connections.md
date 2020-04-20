@@ -1,7 +1,7 @@
 ### Serial port connections Panologic G2's micro HDMI port
 
 The DDC port on the micro HDMI port can be used for a serial port.  This
-leaves the DVI port available for a display if needed. 
+leaves the DVI port available for a display if needed.
 
 | HDMI Signal | Pin   | Serial signal | FPGA Pin |
 | ----------- | ----- | ------------- | -------- |
@@ -23,5 +23,19 @@ board that looks like it would be perfect.
 
 Here's another inexpensive [possibility](https://www.ebay.com/itm/Micro-Mini-HDMI-Male-Connector-Plug-Breakout-Board-19P-Solder-Pad-Pack-of-2/303360754286).
 
-![](https://github.com/skiphansen/fpga_test_soc/blob/master/fpga/panologic_g2/assets/micro_hdmi_plug.png) 
+![](https://github.com/skiphansen/fpga_test_soc/blob/master/fpga/panologic_g2/assets/micro_hdmi_plug.png)
+
+### Serial port connections Panologic G2's micro DVI port
+
+The DDC port on the DVI port can be used for a serial port.  This leaves the micro HDMI port available for a display if needed.
+
+| DVI Signal  | PCB Pin    | DVI Pin | VGA Pin | Serial signal | FPGA Pin |
+| ----------- | ---------- | --------| ------- | ------------- | -------- |
+| DDC SDA     | Outside 21 |    7    |   12    |   PC -> Pano  |  C17     |
+| DDC SCL     | Outside 20 |    6    |   15    |   Pano -> PC  |  C14     |
+| Ground      | Outside 22 |    15   |   10    |   Ground      |          |
+
+darreno099 made his connections using a DVI to VGA adapter and prototyping jumpers.
+
+[![](https://raw.githubusercontent.com/skiphansen/pano_blocks/master/assets/panog2-vga-dcc-serial.png)](https://raw.githubusercontent.com/skiphansen/pano_blocks/master/assets/panog2-vga-dcc-serial.jpg)
 
