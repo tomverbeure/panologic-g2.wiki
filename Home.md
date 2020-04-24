@@ -1,6 +1,10 @@
 # Welcome to the Pano Logic Hackers wiki
-!![](https://github.com/skiphansen/fpga_test_soc/blob/master/fpga/panologic_g2/assets/pano.png) 
+![](https://github.com/skiphansen/fpga_test_soc/blob/master/fpga/panologic_g2/assets/pano.png) 
 
+Please **feel free** to edit this wiki! To fix or add something just click the "edit" button
+at the top right of the page.  To add a new page (Please!) just click the "New Page" button.
+
+## Background
 Pano Logic was a Bay Area startup that manufactured tiny thin clients that 
 were connected to a central server.  The Pano devices have a Ethernet 
 interface, a few USB ports, audio input and output ports, and one or two 
