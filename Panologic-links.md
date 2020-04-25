@@ -20,11 +20,14 @@
 - Skip's [prog_fpga](https://github.com/skiphansen/pano_progfpga) project.
 - Skip's [Z80 CP/M](https://github.com/skiphansen/pano_z80)
 - Skip's [Hello World](https://github.com/skiphansen/pano_hello_g1)
+- Skip's [OPL3](https://github.com/skiphansen/panog1_opl3) Yamaha YMF262 FM synthesis port.
 
 ## Projects for the second generation (G2) Pano logic
 - Tom's reverse engineering [project](https://github.com/tomverbeure/panologic-g2)
 - Skip's [prog_fpga](https://github.com/skiphansen/pano_progfpga) project.
 - Skip's [NES Emulator](https://github.com/skiphansen/panog2_nes) project.
+- Skip's [OPL3](https://github.com/skiphansen/panog2_opl3) Yamaha YMF262 FM synthesis port.
+- Ultra embedded's [test SoC](https://github.com/ultraembedded/fpga_test_soc) 
 - Skip's [USB sniffer](https://github.com/skiphansen/usb_sniffer/blob/master/fpga/panologic_g2)
 - Skip's other [USB sniffer](https://github.com/skiphansen/panog2_usb_sniffer) project (WIP with working Ethernet and TCP/IP stack)
 - Litex based [Linux](https://github.com/timvideos/litex-buildenv/wiki/HowTo-Linux-on-Pano-Logic-G2)!
