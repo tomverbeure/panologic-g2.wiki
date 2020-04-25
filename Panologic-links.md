@@ -31,6 +31,7 @@
 - Skip's [USB sniffer](https://github.com/skiphansen/usb_sniffer/blob/master/fpga/panologic_g2)
 - Skip's other [USB sniffer](https://github.com/skiphansen/panog2_usb_sniffer) project (WIP with working Ethernet and TCP/IP stack)
 - Litex based [Linux](https://github.com/timvideos/litex-buildenv/wiki/HowTo-Linux-on-Pano-Logic-G2)!
+- Prebuilt Linux [image](https://github.com/skiphansen/panog2_linux) and bitfile.
 
 ## Information
 - Tim Jones's G2 reverse engineering [information](https://twj42.github.io/PanoLogicG2_ReverseEngineering/)
