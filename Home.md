@@ -13,7 +13,7 @@ video ports.
 The first generation (G1) Pano was based on the largest Xilinx Spartan-3E 
 family chip and supported a single VGA monitor.  
 
-The second generation (G2) supported two DVI monitors.  Revision A and B 
+The second generation (G2) supported two monitors.  Revision A and B 
 of the G2 devices were based on the Spartan-6 LX150 which is the largest 
 chip in the family.  The revision C G2 device is based on the smaller 
 LX100 device which is still quite large by hobbyist standards.  
