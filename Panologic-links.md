@@ -15,7 +15,7 @@
 - Tom's reverse engineering [project](https://github.com/tomverbeure/panologic)
 - Tom's [Ray tracer](https://github.com/tomverbeure/rt)
 - Skip's [pacman](https://github.com/skiphansen/pano_man)
-- Bzobi's pacmam [fork](https://github.com/bzboi/pano_man) with support for many additional games
+- Bzobi's pacman [fork](https://github.com/bzboi/pano_man) with support for many additional games
 - Wenting's [VerilogBoy](https://github.com/zephray/VerilogBoy)
 - Skip's [prog_fpga](https://github.com/skiphansen/pano_progfpga) project.
 - Skip's [Z80 CP/M](https://github.com/skiphansen/pano_z80)
