@@ -3,13 +3,14 @@
 The DDC port on the micro HDMI port can be used for a serial port.  This
 leaves the DVI port available for a display if needed.
 
-| HDMI Signal | Pin   | Serial signal | FPGA Pin |
-| ----------- | ----- | ------------- | -------- |
-| DDC SCL     |  15   |   PC -> Pano  |  AA21    |
-| DDC SDA     |  16   |   Pano -> PC  |  AB19    |
-| Ground      |  17   |   Ground      |          |
-
 An 5 volt compatible serial port adapter is  required. One such cable is a FTDI [TTL-232R-3V3](https://www.digikey.com/product-detail/en/ftdi-future-technology-devices-international-ltd/TTL-232R-3V3/768-1015-ND/1836393).
+
+| HDMI Signal | Pin   | Serial signal | FPGA Pin |  FTDI  |
+| ----------- | ----- | ------------- | -------- | ------ |
+| DDC SCL     |  15   |   PC -> Pano  |  AA21    | Orange |
+| DDC SDA     |  16   |   Pano -> PC  |  AB19    | Yellow |
+| Ground      |  17   |   Ground      |          | Black  |
+
 
 One way to connect the serial port adapter to the micro HDMI is to use an micro HDMI to HDMI cable and a HDMI breakout 
 board.  This should be easy to wire and physically robust.
@@ -29,11 +30,11 @@ Here's another inexpensive [possibility](https://www.ebay.com/itm/Micro-Mini-HDM
 
 The DDC port on the DVI port can be used for a serial port.  This leaves the micro HDMI port available for a display if needed.
 
-| DVI Signal  | PCB Pin    | DVI Pin | VGA Pin | Serial signal | FPGA Pin |
-| ----------- | ---------- | --------| ------- | ------------- | -------- |
-| DDC SDA     | Outside 21 |    7    |   12    |   PC -> Pano  |  C17     |
-| DDC SCL     | Outside 20 |    6    |   15    |   Pano -> PC  |  C14     |
-| Ground      | Outside 22 |    15   |   10    |   Ground      |          |
+| DVI Signal  | PCB Pin    | DVI Pin | VGA Pin | Serial signal | FPGA Pin |  FTDI  |
+| ----------- | ---------- | --------| ------- | ------------- | -------- | ------ |
+| DDC SDA     | Outside 21 |    7    |   12    |   PC -> Pano  |  C17     | Orange |
+| DDC SCL     | Outside 20 |    6    |   15    |   Pano -> PC  |  C14     | Yellow |
+| Ground      | Outside 22 |    15   |   10    |   Ground      |          | Black  |
 
 darreno099 made his connections using a DVI to VGA adapter and prototyping jumpers.
 
