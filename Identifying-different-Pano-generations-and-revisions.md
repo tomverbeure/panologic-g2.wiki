@@ -22,6 +22,12 @@ The device revision should be printed on a stick on label with the MAC address.
 
 ![](https://raw.githubusercontent.com/skiphansen/pano_blocks/master/assets/panog2_rev_a.png)
 
+## Second generation (G2) rev B
+
+The device revision should be printed on a stick on label with the MAC address.
+
+![](https://raw.githubusercontent.com/skiphansen/pano_blocks/master/assets/panog2_rev_b.png)
+
 ## Second generation (G2) rev C
 
 The device revision should be printed on a stick on label next to the MAC address.
