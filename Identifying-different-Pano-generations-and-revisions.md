@@ -16,6 +16,11 @@ which is still quite large by hobbyist standards.
 
 As far as is known both revisions are identical other that size of the FPGA and SPI chips.  Any design that fits in the Rev C should also work on earlier revisions.  Of course the bit stream must be generated for the correct chip.
 
+## Second generation (G2) rev A
+
+The device revision should be printed on a stick on label with the MAC address.
+
+![](https://raw.githubusercontent.com/skiphansen/pano_blocks/master/assets/panog2_rev_a.png)
 
 ## Second generation (G2) rev C
 
