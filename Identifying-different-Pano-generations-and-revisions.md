@@ -18,11 +18,21 @@ As far as is known both revisions are identical other that size of the FPGA and 
 
 ## Second generation (G2) rev A
 
+The Rev A G2 has a significantly different [PCB](https://github.com/skiphansen/pano_blocks/blob/master/assets/panog2_rev_a_vrs_b_pcb.png) layout than the Rev B and C.  The compatibility of the Rev A with the
+Rev B and C is currently unknown. If anyone has done any testing on a Rev A please drop by the [Gitter](https://gitter.im/panologic/community) chat room and let us know your findings.
+
 The device revision should be printed on a stick on label with the MAC address.
 
 ![](https://raw.githubusercontent.com/skiphansen/pano_blocks/master/assets/panog2_rev_a.png)
 
+Steve Gagnon found what is apparently an early prototype Rev A on ebay.
+
+![](https://raw.githubusercontent.com/skiphansen/pano_blocks/master/assets/panog2_early_rev_a.png)
+
 ## Second generation (G2) rev B
+
+This is the most desirable version of the G2 since it has been used successfully by numerous people
+and has the largest FPGA and SPI flash chips.  There are several projects support it.
 
 The device revision should be printed on a stick on label with the MAC address.
 
