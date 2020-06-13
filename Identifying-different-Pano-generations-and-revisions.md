@@ -10,9 +10,11 @@ and audio output.  The second generation does not have an audio input.
 
 [![](https://raw.githubusercontent.com/skiphansen/pano_blocks/master/assets/panog2_small.png)](https://raw.githubusercontent.com/skiphansen/pano_blocks/master/assets/panog2.png)
 
-Revision A and B of the G2 devices were based on the Spartan-6 LX150 which is the largest 
-chip in the family.  The revision C G2 device is based on the smaller LX100 device
-which is still quite large by hobbyist standards.
+Revision A and B of the G2 devices were based on the Spartan-6 XC6SLX150-2 which is the largest 
+chip in the family.  The revision C G2 device is based on the smaller XC6SLX100-3 which is still quite 
+large by hobbyist standards. The XC6SLX100 has fewer configurable logic blocks (CLBs) than the XC6SLX150,
+but the rest of the resources (on chip block RAMs, DSPs, etc) are the same.  It is interesting that the
+Rev C uses a higher speed grade than the Rev B.
 
 As far as is known both revisions are identical other that size of the FPGA and SPI chips.  Any design that fits in the Rev C should also work on earlier revisions.  Of course the bit stream must be generated for the correct chip.
 
