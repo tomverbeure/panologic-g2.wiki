@@ -33,7 +33,7 @@ G1 device.  It was this [Hackaday article](https://hackaday.com/2018/12/07/racin
 - [Gitter](https://gitter.im/panologic/community) chat room for Panologic hackers.
 
 ## Articles
-
+- [CyroZaps Wiki](https://pano-wiki.cyrozap.com/wiki:g2_zero_client) which started it all.
 - [Original Hackaday](https://hackaday.com/2013/01/11/ask-hackaday-we-might-have-some-fpgas-to-hack/) article from 2013.
 - Hackaday article on Tom's [Raytracker](https://hackaday.com/2018/12/07/racing-the-beam-on-a-thin-client-in-fpgas/).
 - Hackaday article on Skip's [Pacman](https://hackaday.com/2019/01/11/pac-man-fever-comes-to-the-pano-logic-fpga/) project.
