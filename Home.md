@@ -46,6 +46,8 @@ G1 device.  It was this [Hackaday article](https://hackaday.com/2018/12/07/racin
 - Hackaday article on Skip's [pano_progfpga](https://hackaday.com/2019/04/19/pano-logic-fgpa-hacking-just-got-easier/) project.
 - Ttsiodras's blog [post](https://www.thanassis.space/myowncpu.html) about porting the LEON (a SPARC derivative) processor to the G2.
 - Hackaday [article](https://hackaday.com/2019/11/01/sparc-cpu-in-a-cheap-fpga/) about Ttsiodras's LEON port.
+- Benitoss's posts showing how to program a Pano using a USB-Blaster and [URJTAG](http://www.forofpga.es/viewtopic.php?f=179&t=191) or [OpenOCD](http://www.forofpga.es/viewtopic.php?f=179&t=238).
+
 
 ## Projects for the first generation (G1) Pano logic
 - Tom's reverse engineering [project](https://github.com/tomverbeure/panologic).
