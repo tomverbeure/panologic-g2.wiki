@@ -59,6 +59,7 @@ G1 device.  It was this [Hackaday article](https://hackaday.com/2018/12/07/racin
 - Skip's [Z80 CP/M](https://github.com/skiphansen/pano_z80).
 - Skip's [Hello World](https://github.com/skiphansen/pano_hello_g1).
 - Skip's [OPL3](https://github.com/skiphansen/panog1_opl3) Yamaha YMF262 FM synthesis port.
+- David Kuder's [Panopticon](https://github.com/dkgrizzly/panopticon) project 
 
 ## Projects for the second generation (G2) Pano logic
 - Tom's reverse engineering [project](https://github.com/tomverbeure/panologic-g2).
