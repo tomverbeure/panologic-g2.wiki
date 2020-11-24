@@ -45,3 +45,11 @@ The device revision should be printed on a stick on label with the MAC address.
 The device revision should be printed on a stick on label next to the MAC address.
 
 ![](https://raw.githubusercontent.com/skiphansen/pano_blocks/master/assets/panog2_rev_c.png)
+
+### Fujitsu zero client DZ22-2
+
+![](https://github.com/skiphansen/pano_blocks/blob/master/assets/dz22.jpg)
+
+This is an 22 in LCD monitor with a built in Pano device simular to the G2.  See Zeljko Stevanovic's [Github repo](https://github.com/zsteva/panologic-fujitsu) for pictures of the controller.
+
+
