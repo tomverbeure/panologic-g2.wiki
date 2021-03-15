@@ -78,4 +78,7 @@ G1 device.  It was this [Hackaday article](https://hackaday.com/2018/12/07/racin
 - Tim Jones's G2 reverse engineering [information](https://twj42.github.io/PanoLogicG2_ReverseEngineering/).
 - G1 [Schematics!](https://github.com/twj42/PanoLogicG2_ReverseEngineering/blob/master/files/G1_Schematics.zip)
 
+## Other FPGA board to hack
+- [EBAZ4205](https://github.com/xjtuecho/EBAZ4205/wiki) cryptomining control board based on Xlinx Zynq xc7010.
+
 
