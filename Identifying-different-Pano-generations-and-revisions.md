@@ -46,10 +46,18 @@ The device revision should be printed on a stick on label next to the MAC addres
 
 ![](https://raw.githubusercontent.com/skiphansen/pano_blocks/master/assets/panog2_rev_c.png)
 
-### Fujitsu zero client DZ22-2
+## The rare generation (G1.5)
 
-![](https://github.com/skiphansen/pano_blocks/blob/master/assets/dz22.jpg)
+This is a very rare model of the Pano that apparently existed between the first and second generation devices.  The generation labels were assigned by the hacker community not Pano and we didn't know much about these devices when the names were picked.  Hence this device is now generation 1.5!
+
+The model is very similar to the G2 device, but it only support a single DVI monitor.
+
+![](https://github.com/skiphansen/pano_blocks/blob/master/assets/g1_5_back_small.png)
+![](https://github.com/skiphansen/pano_blocks/blob/master/assets/g1_5_front_small.png)
+
+### Fujitsu zero client DZ22-2
 
 This is an 22 in LCD monitor with a built in Pano device simular to the G2.  See Zeljko Stevanovic's [Github repo](https://github.com/zsteva/panologic-fujitsu) for pictures of the controller.
 
-
+![](https://github.com/skiphansen/pano_blocks/blob/master/assets/dz22_1.png)
+![](https://github.com/skiphansen/pano_blocks/blob/master/assets/dz22_2.png)
