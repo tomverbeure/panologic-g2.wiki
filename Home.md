@@ -8,7 +8,27 @@ at the top right of the page.  To add a new page (Please!) just click the "New P
 Pano Logic was a Bay Area startup that manufactured tiny thin clients that 
 were connected to a central server.  The Pano devices have a Ethernet 
 interface, a few USB ports, audio input and output ports, and one or two 
-video ports.  
+video ports.
+
+Unfortunately for Pano Logic, but fortunate for FPGA hobbyists Pano Logic 
+when out of business in 2012.  Shortly thereafter **TONS** of both new and 
+used Pano Logic devices started showing up on ebay for very little money 
+since they were pretty much useless without support.  Even today (April 
+2022) both versions of the Pano Logic devices are still readily available 
+on ebay for little.  
+
+Tom Verbeure has spent a lot of time reverse engineering the Pano Logic 
+devices and created a absolute mind blowing raytracing demo that runs on a 
+G1 device.  It was this [Hackaday article](https://hackaday.com/2018/12/07/racing-the-beam-on-a-thin-client-in-fpgas/) on his project that really got the Pano hacking scene rolling.
+
+## Models
+| Generation | FPGA | SPI flash<br>size| Ethernet | USB ports | Audio in | Monitors |
+| -     |-|   -  | - | - | - | - |
+| G1 | Spartan 3<br>XC3S1600E-5| 1 megabyte |10/100 BaseT | 3 | Yes | 1 x VGA DB15 |
+| G1.5 |Spartan 6<br>XC6SLX100| 8 megabytes  | 10/100/1000 BaseT | 4 | No | 1 x DVI |
+| G2, Rev B |  Spartan 6<br>XC6SLX150  | 16 megabytes | 10/100/1000 BaseT | 4 | No | DVI, Micro HDMI |
+| G2, Rev C | Spartan 6<br>XC6SLX100 |  8 megabytes | 10/100/1000 BaseT | 4 | No | DVI, Micro HDMI |
+| Fujitsu DZ22 | Spartan 6<br>XC6SLX150 | 16 megabytes | 10/100/1000 BaseT | 4 |Yes | Includes 22 inch LCD, external DVI |
 
 The first generation (G1) Pano was based on the largest Xilinx Spartan-3E 
 family chip and supported a single VGA monitor.  
@@ -16,18 +36,9 @@ family chip and supported a single VGA monitor.
 The second generation (G2) supported two monitors.  Revision A and B 
 of the G2 devices were based on the Spartan-6 LX150 which is the largest 
 chip in the family.  The revision C G2 device is based on the smaller 
-LX100 device which is still quite large by hobbyist standards.  
+LX100 device which is still quite large by hobbyist standards.
 
-Unfortunately for Pano Logic, but fortunate for FPGA hobbyists Pano Logic 
-when out of business in 2012.  Shortly thereafter **TONS** of both new and 
-used Pano Logic devices started showing up on ebay for very little money 
-since they were pretty much useless without support.  Even today (April 
-2020) both versions of the Pano Logic devices are still readily available 
-on ebay for little.  
-
-Tom Verbeure has spent a lot of time reverse engineering the Pano Logic 
-devices and created a absolute mind blowing raytracing demo that runs on a 
-G1 device.  It was this [Hackaday article](https://hackaday.com/2018/12/07/racing-the-beam-on-a-thin-client-in-fpgas/) on his project that really got the Pano hacking scene rolling.
+See this [page](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions) for glamour shots and information on how to tell the models apart.
 
 ## Community
 - [Gitter](https://gitter.im/panologic/community) chat room for Panologic hackers.
