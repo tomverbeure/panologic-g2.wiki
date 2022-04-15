@@ -55,6 +55,8 @@ The model is very similar to the G2 device, but it only support a single DVI mon
 ![](https://github.com/skiphansen/pano_blocks/blob/master/assets/g1_5_back_small.png)
 ![](https://github.com/skiphansen/pano_blocks/blob/master/assets/g1_5_front_small.png)
 
+The JTAG connector pinout is the same as a G2.  The power supply connector is the same as a G1.
+
 ## Fujitsu zero client DZ22-2
 
 This is an 22 in LCD monitor with a built in Pano device simular to the G2.  See Zeljko Stevanovic's [Github repo](https://github.com/zsteva/panologic-fujitsu) for pictures of the controller.
