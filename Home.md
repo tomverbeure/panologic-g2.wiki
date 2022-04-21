@@ -22,13 +22,13 @@ devices and created a absolute mind blowing raytracing demo that runs on a
 G1 device.  It was this [Hackaday article](https://hackaday.com/2018/12/07/racing-the-beam-on-a-thin-client-in-fpgas/) on his project that really got the Pano hacking scene rolling.
 
 ## Models
-| Generation | FPGA | SPI flash<br>size| Ethernet | USB ports | Audio in | Monitors |
-| -     |-|   -  | - | - | - | - |
-| G1 | Spartan 3<br>XC3S1600E-5| 1 megabyte |10/100 BaseT | 3 | Yes | 1 x VGA DB15 |
-| G1.5 |Spartan 6<br>XC6SLX100| 8 megabytes  | 10/100/1000 BaseT | 4 | No | 1 x DVI |
-| G2, Rev B |  Spartan 6<br>XC6SLX150  | 16 megabytes | 10/100/1000 BaseT | 4 | No | DVI, Micro HDMI |
-| G2, Rev C | Spartan 6<br>XC6SLX100 |  8 megabytes | 10/100/1000 BaseT | 4 | No | DVI, Micro HDMI |
-| Fujitsu DZ22 | Spartan 6<br>XC6SLX150 | 16 megabytes | 10/100/1000 BaseT | 4 |Yes | Includes 22 inch LCD, external DVI |
+| Generation | FPGA | Flash | RAM | Ethernet | USB<br>ports | Audio in | Monitors |
+| -     |-|   -  | - | - | - | - | -|
+| G1 | Spartan 3<br>XC3S1600E-5| 1 MB|32 MB |10/100 | 3 | Yes | 1 x VGA DB15 |
+| G1.5 |Spartan 6<br>XC6SLX100| 8 MB|128 MB| 10/100/1000 | 4 | No | 1 x DVI |
+| G2, Rev B |  Spartan 6<br>XC6SLX150  | 16 MB|128 MB | 10/100/1000 | 4 | No | 1 x DVI<br>1 x Micro HDMI |
+| G2, Rev C | Spartan 6<br>XC6SLX100 |  8 MB|128 MB| 10/100/1000 | 4 | No | 1 x DVI<br>1 x Micro HDMI |
+| Fujitsu DZ22 | Spartan 6<br>XC6SLX150 | 16 MB|128 MB | 10/100/1000 | 4 |Yes | Includes 22 inch LCD<br>1 x external DVI |
 
 The first generation (G1) Pano was based on the largest Xilinx Spartan-3E 
 family chip and supported a single VGA monitor.  
