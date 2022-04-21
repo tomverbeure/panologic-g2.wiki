@@ -22,13 +22,6 @@ devices and created a absolute mind blowing raytracing demo that runs on a
 G1 device.  It was this [Hackaday article](https://hackaday.com/2018/12/07/racing-the-beam-on-a-thin-client-in-fpgas/) on his project that really got the Pano hacking scene rolling.
 
 ## Models
-| Generation | FPGA | Flash | RAM | Ethernet | USB<br>ports | USB<br>Controller | Audio<br>in | Monitors |
-| -     |-|   -  | - | - | - | - | -| - |
-| G1 | Spartan 3<br>XC3S1600E-5| 1 MB|32 MB |10/100 | 3  | Yes| Yes | 1 x VGA DB15 |
-| G1.5 |Spartan 6<br>XC6SLX100| 8 MB|128 MB| 10/100/1000 | 4 | No| No | 1 x DVI |
-| G2, Rev B |  Spartan 6<br>XC6SLX150  | 16 MB|128 MB | 10/100/1000 | 4 | No| No | 1 x DVI<br>1 x Micro HDMI |
-| G2, Rev C | Spartan 6<br>XC6SLX100 |  8 MB|128 MB| 10/100/1000 | 4 |No | No | 1 x DVI<br>1 x Micro HDMI |
-| Fujitsu DZ22 | Spartan 6<br>XC6SLX150 | 16 MB|128 MB | 10/100/1000 | 4 | No |Yes | Includes 22 inch LCD<br>1 x external DVI |
 
 The first generation (G1) Pano was based on the largest Xilinx Spartan-3E 
 family chip and supported a single VGA monitor.  
@@ -38,7 +31,22 @@ of the G2 devices were based on the Spartan-6 LX150 which is the largest
 chip in the family.  The revision C G2 device is based on the smaller 
 LX100 device which is still quite large by hobbyist standards.
 
+| Generation | FPGA | Flash | RAM | Ethernet | USB<br>ports | USB<br>Controller | Audio<br>in | Monitors |
+| -     |-|   -  | - | - | - | - | -| - |
+| G1 | Spartan 3<br>XC3S1600E-5| 1 MB|32 MB |10/100 | 3  | Yes| Yes | 1 x VGA DB15 |
+| G1.5 |Spartan 6<br>XC6SLX100| 8 MB|128 MB| 10/100/1000 | 4 | No| No | 1 x DVI |
+| G2, Rev B |  Spartan 6<br>XC6SLX150  | 16 MB|128 MB | 10/100/1000 | 4 | No| No | 1 x DVI<br>1 x Micro HDMI |
+| G2, Rev C | Spartan 6<br>XC6SLX100 |  8 MB|128 MB| 10/100/1000 | 4 |No | No | 1 x DVI<br>1 x Micro HDMI |
+| Fujitsu DZ22 | Spartan 6<br>XC6SLX150 | 16 MB|128 MB | 10/100/1000 | 4 | No |Yes | Includes 22 inch LCD<br>1 x external DVI |
+
 See this [page](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions) for glamour shots and information on how to tell the models apart.
+
+## FPGA Features
+| FPGA | Equlvalent<br>Logic Cells| Distributed<br>RAM KBits | Block RAM<br>KBits | 18 x 18 Multipliers<br>or DSP slices | DCMs |
+| - | - | - | - | - | - |
+|XC3S1600E | 33,192K | 321 | 648| 36 | 8 |
+| XC6SLX100 | 101,261K | 976 | 4824 | 180 | 12 |
+| XC6SLX150 | 147,443K | 976 | 4824 | 180 | 12 |
 
 ## Community
 - [Gitter](https://gitter.im/panologic/community) chat room for Panologic hackers.
