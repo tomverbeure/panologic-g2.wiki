@@ -33,11 +33,11 @@ LX100 device which is still quite large by hobbyist standards.
 
 | Generation | FPGA | Flash | RAM | Ethernet | USB<br>ports | USB<br>Controller | Audio<br>in | Monitors |
 | -     |-|   -  | - | - | - | - | -| - |
-| G1 | Spartan 3<br>XC3S1600E-5| 1 MB|32 MB |10/100 | 3  | Yes| Yes | 1 x VGA DB15 |
-| G1.5 |Spartan 6<br>XC6SLX100| 8 MB|128 MB| 10/100/1000 | 4 | No| No | 1 x DVI |
-| G2, Rev B |  Spartan 6<br>XC6SLX150  | 16 MB|128 MB | 10/100/1000 | 4 | No| No | 1 x DVI<br>1 x Micro HDMI |
-| G2, Rev C | Spartan 6<br>XC6SLX100 |  8 MB|128 MB| 10/100/1000 | 4 |No | No | 1 x DVI<br>1 x Micro HDMI |
-| Fujitsu DZ22 | Spartan 6<br>XC6SLX150 | 16 MB|128 MB | 10/100/1000 | 4 | No |Yes | Includes 22 inch LCD<br>1 x external DVI |
+| [G1](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#first-generation-g1) | Spartan 3<br>XC3S1600E-5| 1 MB|32 MB |10/100 | 3  | Yes| Yes | 1 x VGA DB15 |
+| [G1+](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#generation-one-plus-g15) |Spartan 6<br>XC6SLX100| 8 MB|128 MB| 10/100/1000 | 4 | No| No | 1 x DVI |
+| [G2, Rev B](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#second-generation-g2-rev-b) |  Spartan 6<br>XC6SLX150  | 16 MB|128 MB | 10/100/1000 | 4 | No| No | 1 x DVI<br>1 x Micro HDMI |
+| [G2, Rev C](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#second-generation-g2-rev-c) | Spartan 6<br>XC6SLX100 |  8 MB|128 MB| 10/100/1000 | 4 |No | No | 1 x DVI<br>1 x Micro HDMI |
+| [Fujitsu DZ22](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#fujitsu-zero-client-dz22-2) | Spartan 6<br>XC6SLX150 | 16 MB|128 MB | 10/100/1000 | 4 | No |Yes | Includes 22 inch LCD<br>1 x external DVI |
 
 See this [page](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions) for glamour shots and information on how to tell the models apart.
 
