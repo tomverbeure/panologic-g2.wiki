@@ -108,5 +108,5 @@ to open it.
 ## Fujitsu Zero Client DZ19-2
 
 This is an 19 in LCD monitor with a built in Pano device simular to the G2.  
-This on is so rare that I can't even find a picture of one on the Internet,
+This one is so rare that I can't even find a picture of one on the Internet,
 I wonder if it was actually produced.
