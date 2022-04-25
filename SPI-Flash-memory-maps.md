@@ -1,9 +1,9 @@
 ## Second Generation rev B (G2) SPI memory map
 
-This device's flash is 16 megabyte Numonyx M25P128 with a minimum erase size of 256k bytes.
+This device's flash is a 16 megabyte Numonyx M25P128 with a minimum erase size of 256k bytes.
 
 This device's FPGA is a xc6ls150.  The uncompressed bitstream size is 4220212 (0x406534) 
-bytes requiring 17 erase sectors.  
+bytes which requires 17 erase sectors.  
 
 
 |     Byte address     |        usage        | size     | notes |
@@ -14,15 +14,15 @@ bytes requiring 17 erase sectors.
 | 0x446535 -> 0x47ffff | unused              | 230k     |   2   |
 | 0x480000 -> 0x886534 | multiboot bitstream | 4122k    |       |
 | 0x886535 -> 0x8bffff | unused              | 230k     |   3   |
-| 0x8c0000 -> 0x8fffff | MAC adr and unknown | 128k     |   4   |
-| 0x900000 -> 0xffffff | unused              | 594k     |       |
+| 0x8c0000 -> 0x8fffff | MAC adr and unknown | 256k     |   4   |
+| 0x900000 -> 0xffffff | unused              | 7167k    |       |
 
 ## Second Generation rev C (G2_C) memory map
 
-This device uses a 8 megabyte Numonyx M25P64 with a minimum erase size of 64k bytes.
+This device's flash is a 8 megabyte Numonyx M25P64 with a minimum erase size of 64k bytes.
 
 This device's FPGA is a xc6ls100.  The uncompressed bitstream size is 3317908 (0x32A094)
-bytes requiring 51 erase sectors.  
+bytes which requires 51 erase sectors.  
 
 |     Byte address     |        usage        | size     | notes |
 |----------------------|---------------------|----------|-------|
