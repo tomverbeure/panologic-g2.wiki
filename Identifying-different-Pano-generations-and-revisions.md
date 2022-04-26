@@ -9,9 +9,9 @@ The first generation (G1) Pano was based on the largest Xilinx Spartan-3E
 family chip and supports a single VGA monitor, 3 high speed (2.0) USB ports, 10BASE-T/100BASE-T Ethernet, 
 audio input, and audio output.
 
-## Second Generation (G2)
+## Second Generation
 
-The second generation (G2) supported two monitors, 4 high speed (2.0) USB ports, 
+The second generation supported two monitors, 4 high speed (2.0) USB ports, 
 gigabit Ethernet, and audio output.  The second generation does not have an 
 audio input.
 
@@ -30,7 +30,7 @@ revisions.
 
 Of course the bit stream must be generated for the correct chip.
 
-## Second Generation (G2) Rev B
+## Second Generation Rev B (G2_B) 
 
 This is the most desirable revision of the G2 since it has has the largest 
 FPGA and SPI flash chips.
@@ -42,7 +42,7 @@ The device revision should be printed on a stick on label with the MAC address.
 
 ![](https://raw.githubusercontent.com/skiphansen/pano_blocks/master/assets/panog2_rev_b.png)
 
-## Second Generation (G2) Rev C
+## Second Generation Rev C (G2_C)
 
 This revision can run all known projects for the second generation G2 except
 Linux.  
@@ -64,7 +64,7 @@ anyone has done any any work with these rare birds please drop by the
 [Gitter](https://gitter.im/panologic/community) chat room and let us know your 
 findings.
 
-## Second Generation (G2) Rev A
+## Second Generation Rev A (G2_A)
 
 The Rev A G2 has a significantly different [PCB](https://github.com/skiphansen/pano_blocks/blob/master/assets/panog2_rev_a_vrs_b_pcb.png) 
 layout than the Rev B and C.  The compatibility of the Rev A with the Rev B 
@@ -78,7 +78,7 @@ Steve Gagnon found what is apparently an early prototype Rev A on ebay.
 
 ![](https://raw.githubusercontent.com/skiphansen/pano_blocks/master/assets/panog2_early_rev_a.png)
 
-## Generation One Plus (G1.5)
+## Generation One Plus (G1+)
 
 This is a very rare model of the Pano that apparently existed between the 
 first and second generation devices.  The generation labels were assigned by 
