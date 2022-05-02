@@ -6,8 +6,8 @@ at the top right of the page.  To add a new page (Please!) just click the "New P
 
 ## Background
 Pano Logic was a Bay Area startup that manufactured tiny thin clients that 
-were connected to a central server.  The Pano devices have a Ethernet 
-interface, a few USB ports, audio input and output ports, and one or two 
+were connected to a central server.  All Pano devices have a Ethernet 
+interface, a few USB ports, audio output port, and one or two 
 video ports.
 
 Unfortunately for Pano Logic, but fortunate for FPGA hobbyists Pano Logic 
@@ -15,38 +15,13 @@ when out of business in 2012.  Shortly thereafter **TONS** of both new and
 used Pano Logic devices started showing up on ebay for very little money 
 since they were pretty much useless without support.  Even today (April 
 2022) both versions of the Pano Logic devices are still readily available 
-on ebay for little.  
+on ebay for little.
 
 Tom Verbeure has spent a lot of time reverse engineering the Pano Logic 
 devices and created a absolute mind blowing raytracing demo that runs on a 
 G1 device.  It was this [Hackaday article](https://hackaday.com/2018/12/07/racing-the-beam-on-a-thin-client-in-fpgas/) on his project that really got the Pano hacking scene rolling.
 
-## Models
-
-The first generation (G1) Pano was based on the largest Xilinx Spartan-3E 
-family chip and supported a single VGA monitor.  
-
-The second generation (G2) supported two monitors.  Revision A and B 
-of the G2 devices were based on the Spartan-6 LX150 which is the largest 
-chip in the family.  The revision C G2 device is based on the smaller 
-LX100 device which is still quite large by hobbyist standards.
-
-| Generation | FPGA | Flash | RAM | Ethernet | USB<br>ports | USB<br>Controller | Audio<br>in | Monitors |
-| -     |-|   -  | - | - | - | - | -| - |
-| [G1](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#first-generation-g1) | Spartan 3<br>XC3S1600E-5| 1 MB|32 MB |10/100 | 3  | Yes| Yes | 1 x VGA DB15 |
-| [G1+](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#generation-one-plus-g15) |Spartan 6<br>XC6SLX100-?| 8 MB|128 MB| 10/100/1000 | 4 | No| No | 1 x DVI |
-| [G2, Rev B](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#second-generation-g2-rev-b) |  Spartan 6<br>XC6SLX150-2| 16 MB|128 MB | 10/100/1000 | 4 | No| No | 1 x DVI<br>1 x Micro HDMI |
-| [G2, Rev C](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#second-generation-g2-rev-c) | Spartan 6<br>XC6SLX100-3|  8 MB|128 MB| 10/100/1000 | 4 |No | No | 1 x DVI<br>1 x Micro HDMI |
-| [Fujitsu DZ22](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#fujitsu-zero-client-dz22-2) | Spartan 6<br>XC6SLX150-? | 16 MB|128 MB | 10/100/1000 | 4 | No |Yes | Includes 22 inch LCD<br>1 x external DVI |
-
-See this [page](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions) for glamour shots and information on how to tell the models apart.
-
-## FPGA Features
-| FPGA | Equlvalent<br>Logic Cells| Distributed<br>RAM KBits | Block RAM<br>KBits | 18 x 18 Multipliers<br>or DSP slices | DCMs |
-| - | - | - | - | - | - |
-|XC3S1600E | 33,192K | 321 | 648| 36 | 8 |
-| XC6SLX100 | 101,261K | 976 | 4824 | 180 | 12 |
-| XC6SLX150 | 147,443K | 976 | 4824 | 180 | 12 |
+There are several models of the Pano devices that range from the largest chip in the Xilinx Spartan-3E family to the largest chip in the Spartan 6 family.  Please see this [page](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions) for more information on the features of the various models of the Pano Logic devices.
 
 ## Community
 - [Gitter](https://gitter.im/panologic/community) chat room for Panologic hackers.
