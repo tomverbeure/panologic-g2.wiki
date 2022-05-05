@@ -8,7 +8,7 @@ Most of the data in this block is unknown.
 
 These are the differences between two G2 Rev B Panos that both programmed with revision 2049.20 of the bitstream.
 
-![](https://raw.githubusercontent.com/skiphansen/pano_progfpga/master/assets/Pano_Data_g2_diff.png)
+[![](https://raw.githubusercontent.com/skiphansen/pano_progfpga/master/assets/Pano_Data_g2_diff.png)](https://raw.githubusercontent.com/skiphansen/pano_progfpga/master/assets/Pano_Data_g2_diff.png)
 
 ## MAC address
 
