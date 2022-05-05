@@ -14,7 +14,7 @@ bytes which requires 17 erase sectors.
 | 0x446535 -> 0x47ffff | unused              | 230k     |   2   |
 | 0x480000 -> 0x886534 | multiboot bitstream | 4122k    |       |
 | 0x886535 -> 0x8bffff | unused              | 230k     |   3   |
-| 0x8c0000 -> 0x8fffff | MAC adr and unknown | 256k     |   4   |
+| 0x8c0000 -> 0x8fffff | [data block](https://github.com/tomverbeure/panologic-g2/wiki/Pano-Data-Block) | 256k     |   4   |
 | 0x900000 -> 0xffffff | unused              | 7167k    |       |
 
 ## Second Generation rev C (G2_C) memory map
@@ -34,12 +34,11 @@ bytes which requires 51 erase sectors.
 | 0x370000 -> 0x37ffff | unused              | 64k      |       |
 | 0x380000 -> 0x6aa094 | multiboot bitstream | 3240k    |       |
 | 0x6aa094 -> 0x6affff | unused              | 23k      |   3   |
-| 0x6b0000 -> 0x6bffff | MAC adr and unknown | 64k      |   4   |
+| 0x6b0000 -> 0x6bffff |[data block](https://github.com/tomverbeure/panologic-g2/wiki/Pano-Data-Block) | 64k      |   4   |
 | 0x6c0000 -> 0x7fffff | unused/unknown      | 1280k    |       |
 
 ## SPI Flash Memory Map Notes:
 1. These unused bytes are located within the multiboot header erase sector.
 2. These unused bytes are located within a golden bitstream erase sector.
 3. These unused bytes are located within a multiboot bitstream erase sector.
-4. This region contains 232 bytes of mostly unknown data.  The last 3 bytes of 
-the devices MAC address appear to be at offset 0xd in the block.   
+4. This region contains 232 bytes of mostly unknown data.  See this [page](https://github.com/tomverbeure/panologic-g2/wiki/Pano-Data-Block) for additional information.
