@@ -67,6 +67,7 @@ There are several models of the Pano devices that range from the largest chip in
 - Prebuilt Linux [image](https://github.com/skiphansen/panog2_linux) and bitfile.
 - Ttsiodras's multicore [LEON3](https://github.com/ttsiodras/grlib-gpl) (a SPARC derivative) and GRMON port.
 - Tom account of bringing up [DDR2](https://twitter.com/tom_verbeure/status/1186086149778853888) on the G2.
+- Skip's reverse engineering project for the [Fujitsu DZ22-2](https://github.com/skiphansen/panog2_dz22) Zero Client.
 
 ## Information
 - Tim Jones's G2 reverse engineering [information](https://twj42.github.io/PanoLogicG2_ReverseEngineering/).
