@@ -41,6 +41,7 @@ There are several models of the Pano devices that range from the largest chip in
 - Ttsiodras's blog [post](https://www.thanassis.space/myowncpu.html) about porting the LEON (a SPARC derivative) processor to the G2.
 - Hackaday [article](https://hackaday.com/2019/11/01/sparc-cpu-in-a-cheap-fpga/) about Ttsiodras's LEON port.
 - Benitoss's posts showing how to program a Pano using a USB-Blaster and [URJTAG](http://www.forofpga.es/viewtopic.php?f=179&t=191) or [OpenOCD](http://www.forofpga.es/viewtopic.php?f=179&t=238).
+- Tom's [presentation](https://www.youtube.com/watch?v=gWjCJI_u8SU) on his ray tracer at !!Con West 2019.
 
 
 ## Projects for the first generation (G1) Pano logic
