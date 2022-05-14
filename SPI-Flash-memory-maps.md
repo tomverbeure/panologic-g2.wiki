@@ -15,7 +15,7 @@ bytes which requires 17 erase sectors.
 | 0x480000 -> 0x886534 | multiboot bitstream | 4122k    |       |
 | 0x886535 -> 0x8bffff | unused              | 230k     |   3   |
 | 0x8c0000 -> 0x8fffff | [data block](https://github.com/tomverbeure/panologic-g2/wiki/Pano-Data-Block) | 256k     |   4   |
-| 0x900000 -> 0xffffff | unused              | 7167k    |       |
+| 0x900000 -> 0xffffff | unused              | 7168k    |       |
 
 ## Second Generation rev C (G2_C) memory map
 
