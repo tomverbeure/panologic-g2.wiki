@@ -32,7 +32,7 @@ Disassembly of prog_fpga by Ghirdra reveals that the Pano has "Configuration Reg
 ## Configuration registers
 | Register | Usage | Notes |
 | - | - | - |
-| 0x00 | Board ID | G1: 0x00050000<br>G2: 0x08010000<br>G2_C: 0x08010002 |
+| 0x00 | Board ID | G1: 0x00050000<br>G2: 0x08010000<br>G2_C: 0x08010002<br>DZ22-2: 0x08011000 |
 | 0x10 | Upper 2 bytes of MAC Adr ||
 | 0x11 | Lower 4 bytes of MAC Adr ||
 
