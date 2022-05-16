@@ -98,7 +98,6 @@ Steve Gagnon found what is apparently an early prototype Rev A on ebay.
 
 ## Generation One Plus (G1_Plus)
 
-
 ![](https://github.com/skiphansen/pano_blocks/blob/master/assets/g1_5_back_small.png)
 ![](https://github.com/skiphansen/pano_blocks/blob/master/assets/g1_5_front_small.png)
 
@@ -120,7 +119,7 @@ the same as a G1.
 This is an 22 in LCD monitor with a built in Pano device similar to the G2.  
 
 **Links**
-- Zeljko Stevanovic's [reverse engineering](https://github.com/zsteva/panologic-fujitsu) with pictures of the controller.  
+- Zeljko Stevanovic's [reverse engineering](https://github.com/zsteva/panologic-fujitsu) project with pictures of the controller.  
 - Skip's [reverse engineering](https://github.com/skiphansen/panog2_dz22) project.
 - Brief [video](https://www.youtube.com/watch?v=FunpjWlPepY) showing how to open it.
 
