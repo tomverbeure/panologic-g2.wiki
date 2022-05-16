@@ -118,11 +118,11 @@ the same as a G1.
 ![](https://github.com/skiphansen/pano_blocks/blob/master/assets/dz22_2.png)
 
 This is an 22 in LCD monitor with a built in Pano device similar to the G2.  
-See Zeljko Stevanovic's [Github repo](https://github.com/zsteva/panologic-fujitsu) 
-for pictures of the controller.  
 
-Here's a brief [video](https://www.youtube.com/watch?v=FunpjWlPepY) showing how 
-to open it.
+**Links**
+- Zeljko Stevanovic's [reverse engineering](https://github.com/zsteva/panologic-fujitsu) with pictures of the controller.  
+- Skip's [reverse engineering](https://github.com/skiphansen/panog2_dz22) project.
+- Brief [video](https://www.youtube.com/watch?v=FunpjWlPepY) showing how to open it.
 
 ## Fujitsu Zero Client DZ19-2
 
