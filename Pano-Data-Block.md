@@ -23,16 +23,19 @@ Disassembly of prog_fpga by Ghirdra reveals that the Pano has "Configuration Reg
 
 | Byte | Usage | Notes |
 | - | - | - |
-| 0 | Flags | The only values observed are 0x10 and 0x40.<br>It appears that 0x40 are the default values and 0x10 are values which have been set. |
-| 1 | always 0 | unknown |
-| 2 | 0x00 or 0x80 | unknown |
-| 3 | Configuration register number ||
+| 0, 1 | Type | 0x1000 = "CFG WR OPCODE"<br>0x4000 = "WR OPCODE" |
+| 2,3 | Configuration register number ||
 | 4 -> 7 | 32 bit Value ||
 
 ## Configuration registers
 | Register | Usage | Notes |
 | - | - | - |
 | 0x00 | Board ID | G1: 0x00050000<br>G1+: 0x10010001<br>G2: 0x08010000<br>G2_C: 0x08010002<br>DZ22-2: 0x08011000 |
+| 0x01 | Chip ID | FPGA Major and Minor Ref|
 | 0x10 | Upper 2 bytes of MAC Adr ||
 | 0x11 | Lower 4 bytes of MAC Adr ||
+| 0x18 | Peer IP address||
+| 0x30 | ncp_ctrl| Bit map, setting LSB causes DHCP to start |
+
+
 
