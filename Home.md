@@ -46,6 +46,7 @@ There are several models of the Pano devices that range from the largest chip in
 
 ## Projects for the first generation (G1) Pano logic
 - Tom's reverse engineering [project](https://github.com/tomverbeure/panologic).
+- Tom's hackaday.io [project](https://hackaday.io/project/136227-pano-logic-zero-client-g1)
 - Tom's [Ray tracer](https://github.com/tomverbeure/rt).
 - Skip's [pacman](https://github.com/skiphansen/pano_man).
 - Bzobi's pacman [fork](https://github.com/bzboi/pano_man) with support for many additional games.
