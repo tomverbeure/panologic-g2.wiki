@@ -28,14 +28,14 @@ bytes which requires 51 erase sectors.
 |----------------------|---------------------|----------|-------|
 | 0x000000 -> 0x000034 | multiboot header    | 52 bytes |       |
 | 0x000035 -> 0x00ffff | unused              | 63k      |   1   |
-| 0x020000 -> 0x03ffff | unused              | 128k     |       |
+| 0x010000 -> 0x03ffff | unused              | 192k     |       |
 | 0x040000 -> 0x36a094 | golden bitstream    | 3240k    |       |
 | 0x36a095 -> 0x36ffff | unused              | 23k      |   2   |
 | 0x370000 -> 0x37ffff | unused              | 64k      |       |
 | 0x380000 -> 0x6aa094 | multiboot bitstream | 3240k    |       |
 | 0x6aa094 -> 0x6affff | unused              | 23k      |   3   |
-| 0x6b0000 -> 0x6bffff |[data block](https://github.com/tomverbeure/panologic-g2/wiki/Pano-Data-Block) | 64k      |   4   |
-| 0x6c0000 -> 0x7fffff | unused/unknown      | 1280k    |       |
+| 0x6c0000 -> 0x6cffff |[data block](https://github.com/tomverbeure/panologic-g2/wiki/Pano-Data-Block) | 64k      |   4   |
+| 0x6d0000 -> 0x7fffff | unused              | 1216k    |       |
 
 ## SPI Flash Memory Map Notes:
 1. These unused bytes are located within the multiboot header erase sector.
