@@ -42,6 +42,7 @@ There are several models of the Pano devices that range from the largest chip in
 - Hackaday [article](https://hackaday.com/2019/11/01/sparc-cpu-in-a-cheap-fpga/) about Ttsiodras's LEON port.
 - Benitoss's posts showing how to program a Pano using a USB-Blaster and [URJTAG](http://www.forofpga.es/viewtopic.php?f=179&t=191) or [OpenOCD](http://www.forofpga.es/viewtopic.php?f=179&t=238).
 - Tom's [presentation](https://www.youtube.com/watch?v=gWjCJI_u8SU) on his ray tracer at !!Con West 2019.
+- Tom account of bringing up [DDR2](https://twitter.com/tom_verbeure/status/1186086149778853888) on the G2.
 
 
 ## Projects for the first generation (G1) Pano logic
@@ -68,7 +69,6 @@ There are several models of the Pano devices that range from the largest chip in
 - Litex based [Linux](https://github.com/timvideos/litex-buildenv/wiki/HowTo-Linux-on-Pano-Logic-G2)!
 - Prebuilt Linux [image](https://github.com/skiphansen/panog2_linux) and bitfile.
 - Ttsiodras's multicore [LEON3](https://github.com/ttsiodras/grlib-gpl) (a SPARC derivative) and GRMON port.
-- Tom account of bringing up [DDR2](https://twitter.com/tom_verbeure/status/1186086149778853888) on the G2.
 - Skip's reverse engineering project for the [Fujitsu DZ22-2](https://github.com/skiphansen/panog2_dz22) Zero Client.
 - Magnus's [fpgaprog](https://github.com/Saanlima/Pano_G2C/tree/master/fpgaprog) utility for the Pano G2.
 - Magnus's [sources](https://github.com/Saanlima/Pano_G2C/tree/master/bscan_spi_xc3sprog) xc3sprog bit files for the Pano G2.
