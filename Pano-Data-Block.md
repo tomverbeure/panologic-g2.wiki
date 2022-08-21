@@ -32,6 +32,10 @@ Disassembly of prog_fpga by Ghirdra reveals that the Pano has "Configuration Reg
 | - | - | - |
 | 0x00 | Board ID | G1: 0x00050000<br>G1+: 0x10010001<br>G2: 0x08010000<br>G2_C: 0x08010002<br>DZ22-2: 0x08011000 |
 | 0x01 | Chip ID | FPGA Major and Minor Ref|
+| 0x04 | Serial 3210 | Serial Number ASCII String (Byte swapped)|
+| 0x05 | Serial 7654 ||
+| 0x06 | Serial BA98 ||
+| 0x07 | Serial FEDC ||
 | 0x10 | Upper 2 bytes of MAC Adr ||
 | 0x11 | Lower 4 bytes of MAC Adr ||
 | 0x18 | Peer IP address||
