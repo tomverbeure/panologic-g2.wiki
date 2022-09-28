@@ -76,7 +76,7 @@ There are several models of the Pano devices that range from the largest chip in
 
 ## Information
 - Tim Jones's G2 reverse engineering [information](https://twj42.github.io/PanoLogicG2_ReverseEngineering/).
-- G1 [Schematics!](https://github.com/twj42/PanoLogicG2_ReverseEngineering/blob/master/files/G1_Schematics.zip)
+- Schematics for the [G1](https://github.com/twj42/PanoLogicG2_ReverseEngineering/blob/master/files/G1_Schematics.zip). The schematics for the DZ-22 have been posted in [gitter](https://gitter.im/panologic/community).  Schematics for the G2 have not been located, but the DZ-22 is very similar.
 - Cyrozap's Wireshark [dissector](https://github.com/cyrozap/Pano-Logic-TNP-Dissector.git) for the Pano Logic Thin Network Protocol]
 
 ## Other FPGA board to hack
