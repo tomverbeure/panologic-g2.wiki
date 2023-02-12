@@ -12,13 +12,15 @@ A rule can be created for the serial port dongle that gives permission to all us
 which cures the problem.  
 
 ```
-SUBSYSTEM=="tty", ATTRS{idVendor}=="0403",ATTRS{serial}=="FTFXZ3BX", SYMLINK+="ttyUSB.Pano",MODE="666"
-SUBSYSTEM=="usb", ATTRS{idVendor}=="0403",ATTRS{serial}=="FTFXZ3BX",MODE="666"
+SUBSYSTEM=="tty", ATTRS{idVendor}=="0403",ATTRS{serial}=="????????", SYMLINK+="ttyUSB.Pano",MODE="666"
+SUBSYSTEM=="usb", ATTRS{idVendor}=="0403",ATTRS{serial}=="????????",MODE="666"
 ```
 
 This sledge hammer solution isn't secure, but it is probably suitable for most users.
 
-If you run into similar problems create /etc/udev/rules.d/TTL232R-3V3.rules to match your device.  
+If you run into similar problems create /etc/udev/rules.d/TTL232R-3V3.rules to match your device (replacing "??????" with
+the actual serial number of your dongle).  
+
 Once you unplug and plug your USB serial cable iMpact and chipscope should work again.
 
 The rule also creates a symbolic link for the USB serial port to /dev/ttyUSB.Pano.  If you use this
