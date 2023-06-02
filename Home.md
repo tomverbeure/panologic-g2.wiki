@@ -73,6 +73,7 @@ There are several models of the Pano devices that range from the largest chip in
 - Magnus's [fpgaprog](https://github.com/Saanlima/Pano_G2C/tree/master/fpgaprog) utility for the Pano G2.
 - Magnus's [sources](https://github.com/Saanlima/Pano_G2C/tree/master/bscan_spi_xc3sprog) xc3sprog bit files for the Pano G2.
 - Skip's [panog2_ldr](https://github.com/skiphansen/panog2_ldr) Network based loader and flasher for Pano G2 devices
+- Skip's [USB support](https://github.com/skiphansen/panog2_usb) project (not working, HELP NEEDED!  See repo for details)
 
 ## Information
 - Tim Jones's G2 reverse engineering [information](https://twj42.github.io/PanoLogicG2_ReverseEngineering/).
@@ -83,5 +84,6 @@ There are several models of the Pano devices that range from the largest chip in
 
 ## Other FPGA board to hack
 - [EBAZ4205](https://github.com/xjtuecho/EBAZ4205/wiki) cryptomining control board based on Xlinx Zynq xc7010.
+
 
 
