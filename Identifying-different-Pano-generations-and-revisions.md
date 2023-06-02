@@ -9,13 +9,13 @@ The second generation (G2) was based on a large Xilinx Spartan-6 and supported t
 
 Finally there is a rare version of the G2 which only supported a single DVI monitor which we call the G1 plus.
 
-| Generation | FPGA | Flash | RAM | Ethernet | USB<br>ports | USB<br>Controller | Audio<br>in | Monitors |
-| -     |-|   -  | - | - | - | - | -| - |
-| [G1](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#first-generation-g1) | Spartan 3<br>[XC3S1600E-5](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#fpga-features)| 1 MB|32 MB |10/100 | 3  | Yes| Yes | 1 x VGA DB15 |
-| [G1 Plus](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#generation-one-plus-g1_plus) |Spartan 6<br>[XC6SLX100-?](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#fpga-features)| 8 MB|128 MB| 10/100/1000 | 4 | No| No | 1 x DVI |
-| [G2, Rev B](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#second-generation-rev-b-g2_b) |  Spartan 6<br>[XC6SLX150-2](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#fpga-features)| 16 MB|128 MB | 10/100/1000 | 4 | No| No | 1 x DVI<br>1 x Micro HDMI |
-| [G2, Rev C](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#second-generation-rev-c-g2_c) | Spartan 6<br>[XC6SLX100-3](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#fpga-features)|  8 MB|128 MB| 10/100/1000 | 4 |No | No | 1 x DVI<br>1 x Micro HDMI |
-| [Fujitsu DZ22](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#fujitsu-zero-client-dz22-2) | Spartan 6<br>[XC6SLX150-?](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#fpga-features) | 16 MB|128 MB | 10/100/1000 | 4 | No |Yes | Includes 22 inch LCD<br>1 x external DVI |
+| Generation | FPGA | Flash | RAM | Block RAM | Ethernet | USB<br>ports | USB<br>Controller | Audio<br>in | Monitors |
+| -     |-|   -  | - | - | - | - | -| - |-|
+| [G1](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#first-generation-g1) | Spartan 3<br>[XC3S1600E-5](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#fpga-features)| 1 MB|32 MB |648kBits /<br> 72K bytes |10/100 | 3  | Yes| Yes | 1 x VGA DB15 |
+| [G1 Plus](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#generation-one-plus-g1_plus) |Spartan 6<br>[XC6SLX100-?](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#fpga-features)| 8 MB|128 MB| 4,824 kBits /<br> 536k bytes | 10/100/1000 | 4 | No| No | 1 x DVI |
+| [G2, Rev B](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#second-generation-rev-b-g2_b) |  Spartan 6<br>[XC6SLX150-2](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#fpga-features)| 16 MB|128 MB | 4,824 kBits /<br> 536k bytes| 10/100/1000 | 4 | No| No | 1 x DVI<br>1 x Micro HDMI |
+| [G2, Rev C](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#second-generation-rev-c-g2_c) | Spartan 6<br>[XC6SLX100-3](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#fpga-features)|  8 MB|128 MB| 4,824 kBits /<br> 536k bytes| 10/100/1000 | 4 |No | No | 1 x DVI<br>1 x Micro HDMI |
+| [Fujitsu DZ22](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#fujitsu-zero-client-dz22-2) | Spartan 6<br>[XC6SLX150-?](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#fpga-features) | 16 MB|128 MB | 4,824 kBits / <br> 536k bytes |10/100/1000 | 4 | No |Yes | Includes 22 inch LCD<br>1 x external DVI |
 
 ## First Generation (G1)
 ![](https://raw.githubusercontent.com/skiphansen/pano_blocks/master/assets/panog1.png)
@@ -135,3 +135,4 @@ I wonder if it was actually produced.
 |XC3S1600E | 33,192K | 321 | 648| 36 | 8 |
 | XC6SLX100 | 101,261K | 976 | 4824 | 180 | 12 |
 | XC6SLX150 | 147,443K | 976 | 4824 | 180 | 12 |
+
