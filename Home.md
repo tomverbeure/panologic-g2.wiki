@@ -13,9 +13,9 @@ video ports.
 Unfortunately for Pano Logic, but fortunate for FPGA hobbyists Pano Logic 
 when out of business in 2012.  Shortly thereafter **TONS** of both new and 
 used Pano Logic devices started showing up on ebay for very little money 
-since they were pretty much useless without support.  Even today (April 
-2022) both versions of the Pano Logic devices are still readily available 
-on ebay for little.
+since they were pretty much useless without support.  Even today (June
+2023) both versions of the Pano Logic devices are still readily available 
+on [ebay](https://www.ebay.com/sch/i.html?_nkw=pano+logic) for little.
 
 Tom Verbeure has spent a lot of time reverse engineering the Pano Logic 
 devices and created a absolute mind blowing raytracing demo that runs on a 
