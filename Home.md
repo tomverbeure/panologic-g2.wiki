@@ -75,6 +75,7 @@ There are several models of the Pano devices that range from the largest chip in
 - Skip's [panog2_ldr](https://github.com/skiphansen/panog2_ldr) Network based loader and flasher for Pano G2 devices
 - Skip's [USB support](https://github.com/skiphansen/panog2_usb) project (not working, HELP NEEDED!  See repo for details)
 - David Kuder's [Pano Term](https://github.com/dkgrizzly/pano_term) for the DZ22 (should work on an G2 as well).
+- [SD card support](https://github.com/skiphansen/panog2_sdcard) proof of concept.
 
 ## Information
 - Tim Jones's G2 reverse engineering [information](https://twj42.github.io/PanoLogicG2_ReverseEngineering/).
