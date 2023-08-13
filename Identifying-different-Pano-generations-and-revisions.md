@@ -17,6 +17,13 @@ Finally there is a rare version of the G2 which only supported a single DVI moni
 | [G2, Rev C](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#second-generation-rev-c-g2_c) | Spartan 6<br>[XC6SLX100-3](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#fpga-features)|  8 MB|128 MB| 4,824 kBits /<br> 536k bytes| 10/100/1000 | 4 |No | No | 1 x DVI<br>1 x Micro HDMI |
 | [Fujitsu DZ22](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#fujitsu-zero-client-dz22-2) | Spartan 6<br>[XC6SLX150-?](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions#fpga-features) | 16 MB|128 MB | 4,824 kBits / <br> 536k bytes |10/100/1000 | 4 | No |Yes | Includes 22 inch LCD<br>1 x external DVI |
 
+## FPGA Features
+| FPGA | Equlvalent<br>Logic Cells| Distributed<br>RAM KBits | Block RAM<br>KBits | 18 x 18 Multipliers<br>or DSP slices | DCMs |
+| - | - | - | - | - | - |
+|XC3S1600E | 33,192K | 321 | 648| 36 | 8 |
+| XC6SLX100 | 101,261K | 976 | 4824 | 180 | 12 |
+| XC6SLX150 | 147,443K | 976 | 4824 | 180 | 12 |
+
 ## First Generation (G1)
 ![](https://raw.githubusercontent.com/skiphansen/pano_blocks/master/assets/panog1.png)
 
@@ -129,10 +136,12 @@ This is an 19 in LCD monitor with a built in Pano device simular to the G2.
 This one is so rare that I can't even find a picture of one on the Internet,
 I wonder if it was actually produced.
 
-## FPGA Features
-| FPGA | Equlvalent<br>Logic Cells| Distributed<br>RAM KBits | Block RAM<br>KBits | 18 x 18 Multipliers<br>or DSP slices | DCMs |
-| - | - | - | - | - | - |
-|XC3S1600E | 33,192K | 321 | 648| 36 | 8 |
-| XC6SLX100 | 101,261K | 976 | 4824 | 180 | 12 |
-| XC6SLX150 | 147,443K | 976 | 4824 | 180 | 12 |
+## Rectangular first Generation
+
+<img src="https://github.com/skiphansen/pano_blocks/blob/master/assets/g0_5_rear.jpg" width="500">
+<img src="https://github.com/skiphansen/pano_blocks/blob/master/assets/g0_5_front.jpg" width="500">
+
+This model is assumed to be a first generation in a rectangular sheet metal box rather than the usual die cast cube.  This assumption is based on the 3 USB ports and VGA connector.
+
+These found their way to ebay in 2023.  The seller couldn't even find a model number on them.  He had more then 10 which were in new in the original Pano box.
 
