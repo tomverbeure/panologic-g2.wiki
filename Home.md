@@ -13,8 +13,8 @@ video ports.
 Unfortunately for Pano Logic, but fortunate for FPGA hobbyists Pano Logic 
 when out of business in 2012.  Shortly thereafter **TONS** of both new and 
 used Pano Logic devices started showing up on ebay for very little money 
-since they were pretty much useless without support.  Even today (June
-2023) both versions of the Pano Logic devices are still readily available 
+since they were pretty much useless without support.  Even today (December
+2026) both versions of the Pano Logic devices are still readily available 
 on [ebay](https://www.ebay.com/sch/i.html?_nkw=pano+logic) for little.
 
 Tom Verbeure has spent a lot of time reverse engineering the Pano Logic 
@@ -73,9 +73,10 @@ There are several models of the Pano devices that range from the largest chip in
 - Magnus's [fpgaprog](https://github.com/Saanlima/Pano_G2C/tree/master/fpgaprog) utility for the Pano G2.
 - Magnus's [sources](https://github.com/Saanlima/Pano_G2C/tree/master/bscan_spi_xc3sprog) xc3sprog bit files for the Pano G2.
 - Skip's [panog2_ldr](https://github.com/skiphansen/panog2_ldr) Network based loader and flasher for Pano G2 devices
-- Skip's [USB support](https://github.com/skiphansen/panog2_usb) project (not working, HELP NEEDED!  See repo for details)
+- Skip's [USB support](https://github.com/skiphansen/panog2_usb) project (work in progress see repo for details)
 - David Kuder's [Pano Term](https://github.com/dkgrizzly/pano_term) for the DZ22 (should work on an G2 as well).
-- [SD card support](https://github.com/skiphansen/panog2_sdcard) proof of concept.
+- Skip's [SD card support](https://github.com/skiphansen/panog2_sdcard) proof of concept.
+- Avpanasyuk's [mandelbrot](https://github.com/avpanasyuk/pano-mandelbrot) fly-through wall panel: 1080p60 zoom.
 
 ## Information
 - Tim Jones's G2 reverse engineering [information](https://twj42.github.io/PanoLogicG2_ReverseEngineering/).
