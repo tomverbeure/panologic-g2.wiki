@@ -1,6 +1,6 @@
 ## Pano Data Block
 
-The SPI flash block at address 0x000e0000 (G1), 0x8c0000 (G2 Rev B) or 0x6b0000 (G2_C) appears to be a data block which is programmed by the factory with device specific information.
+The SPI flash block at address 0x000e0000 (G1), 0x8c0000 (G2 Rev B) or 0x6c0000 (G2_C) appears to be a data block which is programmed by the factory with device specific information.
 
 The meaning of most of the data in this block is unknown.
 
