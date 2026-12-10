@@ -132,9 +132,18 @@ This is an 22 in LCD monitor with a built in Pano device similar to the G2.
 
 ## Fujitsu Zero Client DZ19-2
 
-This is an 19 in LCD monitor with a built in Pano device simular to the G2.  
-This one is so rare that I can't even find a picture of one on the Internet,
-I wonder if it was actually produced.
+<img width="494" height="500" alt="image" src="https://github.com/user-attachments/assets/23855387-edd1-44d5-80e2-53b6a938ae32" />
+
+This is an 19 in LCD monitor with a built in Pano device simular to the G1.  
+
+## Fujitsu D602 Zero Client
+
+<img width=25% alt="image" src="https://github.com/user-attachments/assets/b02291b9-5af8-4b6c-a0d5-95f05dd85495" />
+
+The Fujitsu D602 Zero Client is a Xilinx XC3S1600E chip mounted on a Pano Logic G1 board directly inside a 22" display. 
+
+Very rare, one showed up in Germany for sale by a hacker who had already cut an access port for the JTAG connector.
+
 
 ## Rectangular first Generation
 
