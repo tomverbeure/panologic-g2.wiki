@@ -57,6 +57,7 @@ There are several models of the Pano devices that range from the largest chip in
 - Skip's [Hello World](https://github.com/skiphansen/pano_hello_g1).
 - Skip's [OPL3](https://github.com/skiphansen/panog1_opl3) Yamaha YMF262 FM synthesis port.
 - David Kuder's [Panopticon](https://github.com/dkgrizzly/panopticon) project 
+- David Kuder's [pantotune](https://github.com/dkgrizzly/panotune) Player for streaming media.
 
 ## Projects for the second generation (G2) Pano logic
 - Tom's reverse engineering [project](https://github.com/tomverbeure/panologic-g2).
