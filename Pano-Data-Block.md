@@ -40,14 +40,3 @@ Disassembly of prog_fpga by Ghirdra reveals that the Pano has "Configuration Reg
 | 0x11 | Lower 4 bytes of MAC Adr ||
 | 0x18 | Peer IP address||
 | 0x30 | ncp_ctrl| Bit map, setting LSB causes DHCP to start |
-
-## New Configuration registers
-
-These Configuration registers are used by the [pano_ldr](https://github.com/skiphansen/panog2_ldr) project.
-
-| Register | Usage | Notes |
-| - | - | - |
-| 0x6DAC4 | AUTO_BOOT |Autoboot:<br>0: Off<br>1: On<br>2: Delayed |
-| 0x6DAC5 | AUTO_BOOT_ADR | golden image SPI flash address|
-| 0x6DAC6 | TFTP_SRV | TFTP server IP address |
-
