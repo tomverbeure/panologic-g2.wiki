@@ -77,7 +77,7 @@ There are several models of the Pano devices that range from the largest chip in
 - Skip's [USB support](https://github.com/skiphansen/panog2_usb) project (work in progress see repo for details)
 - David Kuder's [Pano Term](https://github.com/dkgrizzly/pano_term) for the DZ22 (should work on an G2 as well).
 - Skip's [SD card support](https://github.com/skiphansen/panog2_sdcard) proof of concept.
-- Avpanasyuk's [mandelbrot](https://github.com/avpanasyuk/pano-mandelbrot) fly-through wall panel: 1080p60 zoom.
+- Avpanasyuk's [mandelbrot](https://github.com/avpanasyuk/pano-mandelbrot) fly-through wall panel: 1080p60 zoom.  A [demo](https://youtu.be/cceourbEtZw) is available.
 
 ## Information
 - Tim Jones's G2 reverse engineering [information](https://twj42.github.io/PanoLogicG2_ReverseEngineering/).
