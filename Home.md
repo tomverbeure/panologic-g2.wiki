@@ -1,4 +1,4 @@
-# Welcome to the Pano Logic Hackers wiki
+# Welcome to the Panologic Hackers WIKI
 ![](https://github.com/skiphansen/fpga_test_soc/blob/master/fpga/panologic_g2/assets/pano.png) 
 
 Please **feel free** to edit this wiki! To fix or add something just click the "edit" button
