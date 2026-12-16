@@ -4,6 +4,8 @@
 Please **feel free** to edit this wiki! To fix or add something just click the "edit" button
 at the top right of the page.  To add a new page (Please!) just click the "New Page" button.
 
+For questions or encouragement join us on [Discord](https://discord.gg/DsxYY4Mxjz).
+
 ## Background
 Pano Logic was a Bay Area startup that manufactured tiny thin clients that 
 were connected to a central server.  All Pano devices have a Ethernet 
@@ -41,7 +43,9 @@ solution is to install ISE in a [docker](https://github.com/LIV2/ise-docker) con
 is to use the Xilinx/AMD's VM.
 
 ## Community
-- [Gitter](https://gitter.im/panologic/community) chat room for Pano Logic hackers.
+- [Discord](https://discord.gg/DsxYY4Mxjz).
+- [Gitter](https://gitter.im/panologic/community) Legacy chat room.
+
 
 ## Articles
 - [CyroZaps Wiki](https://pano-wiki.cyrozap.com/wiki:g2_zero_client) which started it all.
