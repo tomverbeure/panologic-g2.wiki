@@ -23,6 +23,23 @@ G1 device.  It was this [Hackaday article](https://hackaday.com/2018/12/07/racin
 
 There are several models of the Pano devices that range from the largest chip in the Xilinx Spartan-3E family to the largest chip in the Spartan 6 family.  Please see this [page](https://github.com/tomverbeure/panologic-g2/wiki/Identifying-different-Pano-generations-and-revisions) for more information on the features of the various models of the Pano Logic devices.
 
+## 2026 Update
+
+The good news is that AI coding assistants are very good at Verilog and even quite knowledgeable about 13+ year 
+old tools like ISE.
+
+FPGA hacking for the hobbiest has always had a steep learning curve which has probably been insurmountable
+for many. AI assistants are flattening the learning curve dramatically. Complete projects can now be completed 
+in a couple of weeks with Avpanasyuk's 
+[mandelbrot](https://youtu.be/cceourbEtZw) and David Kuder's [pantotune](https://github.com/dkgrizzly/panotune) 
+being excellent examples.
+
+Supprisingly  Panos still readily available on [ebay](https://www.ebay.com/sch/i.html?_nkw=pano+logic)!
+
+The bad news is that it's becoming increasingly difficult to install ISE natively on modern systems.  One
+solution is to install ISE in a [docker](https://github.com/LIV2/ise-docker) container, another 
+is to use the Xilinx/AMD's VM.
+
 ## Community
 - [Gitter](https://gitter.im/panologic/community) chat room for Panologic hackers.
 
@@ -78,6 +95,7 @@ There are several models of the Pano devices that range from the largest chip in
 - David Kuder's [Pano Term](https://github.com/dkgrizzly/pano_term) for the DZ22 (should work on an G2 as well).
 - Skip's [SD card support](https://github.com/skiphansen/panog2_sdcard) proof of concept.
 - Avpanasyuk's [mandelbrot](https://github.com/avpanasyuk/pano-mandelbrot) fly-through wall panel: 1080p60 zoom.  A [demo](https://youtu.be/cceourbEtZw) is available.
+- David Kuder's [pantotune](https://github.com/dkgrizzly/panotune) Player for streaming media.
 
 ## Information
 - Tim Jones's G2 reverse engineering [information](https://twj42.github.io/PanoLogicG2_ReverseEngineering/).
@@ -88,6 +106,4 @@ There are several models of the Pano devices that range from the largest chip in
 
 ## Other FPGA board to hack
 - [EBAZ4205](https://github.com/xjtuecho/EBAZ4205/wiki) cryptomining control board based on Xlinx Zynq xc7010.
-
-
 
