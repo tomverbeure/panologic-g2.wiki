@@ -1,4 +1,4 @@
-# Welcome to the Panologic Hackers WIKI
+# Welcome to the Pano Logic Hackers WIKI
 ![](https://github.com/skiphansen/fpga_test_soc/blob/master/fpga/panologic_g2/assets/pano.png) 
 
 Please **feel free** to edit this wiki! To fix or add something just click the "edit" button
@@ -28,20 +28,20 @@ There are several models of the Pano devices that range from the largest chip in
 The good news is that AI coding assistants are very good at Verilog and even quite knowledgeable about 13+ year 
 old tools like ISE.
 
-FPGA hacking for the hobbiest has always had a steep learning curve which has probably been insurmountable
+FPGA hacking for the hobbyist has always had a steep learning curve which has probably been insurmountable
 for many. AI assistants are flattening the learning curve dramatically. Complete projects can now be completed 
 in a couple of weeks with Avpanasyuk's 
 [mandelbrot](https://youtu.be/cceourbEtZw) and David Kuder's [pantotune](https://github.com/dkgrizzly/panotune) 
 being excellent examples.
 
-Supprisingly  Panos still readily available on [ebay](https://www.ebay.com/sch/i.html?_nkw=pano+logic)!
+Surprisingly Panos are still readily available on [ebay](https://www.ebay.com/sch/i.html?_nkw=pano+logic)!
 
 The bad news is that it's becoming increasingly difficult to install ISE natively on modern systems.  One
 solution is to install ISE in a [docker](https://github.com/LIV2/ise-docker) container, another 
 is to use the Xilinx/AMD's VM.
 
 ## Community
-- [Gitter](https://gitter.im/panologic/community) chat room for Panologic hackers.
+- [Gitter](https://gitter.im/panologic/community) chat room for Pano Logic hackers.
 
 ## Articles
 - [CyroZaps Wiki](https://pano-wiki.cyrozap.com/wiki:g2_zero_client) which started it all.
