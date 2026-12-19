@@ -118,6 +118,8 @@ The model is very similar to the G2 device, but it only support a single DVI mon
 The JTAG connector pinout is the same as a G2.  The power supply connector is 
 the same as a G1.
 
+Projects which target a Rev C G2 are compatible but with only a single monitor.  Which of the 2 video ports the DVI port corresponds to is unknown.
+
 ## Fujitsu Zero Client DZ22-2
 
 ![](https://github.com/skiphansen/pano_blocks/blob/master/assets/dz22_1.png)
