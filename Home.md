@@ -79,6 +79,7 @@ is to use the Xilinx/AMD's VM.
 - Skip's [OPL3](https://github.com/skiphansen/panog1_opl3) Yamaha YMF262 FM synthesis port.
 - David Kuder's [Panopticon](https://github.com/dkgrizzly/panopticon) project 
 - David Kuder's [pantotune](https://github.com/dkgrizzly/panotune) Player for streaming media.
+- David Kuder's [panovnc](https://github.com/dkgrizzly/panovnc) VNC (RFB) thin client.
 
 ## Projects for the second generation (G2) Pano logic
 - Tom's reverse engineering [project](https://github.com/tomverbeure/panologic-g2).
@@ -100,6 +101,9 @@ is to use the Xilinx/AMD's VM.
 - Skip's [SD card support](https://github.com/skiphansen/panog2_sdcard) proof of concept.
 - Avpanasyuk's [mandelbrot](https://github.com/avpanasyuk/pano-mandelbrot) fly-through wall panel: 1080p60 zoom.  A [demo](https://youtu.be/cceourbEtZw) is available.
 - David Kuder's [pantotune](https://github.com/dkgrizzly/panotune) Player for streaming media.
+- Mike Wolak's [pano-g2-amiga](https://github.com/mikewolak/pano-g2-amiga) An A1200-class Amiga.
+- David Kuder's [panobsd](https://github.com/dkgrizzly/panobsd) 4.4BSD-Lite2 (LiteBSD) running on a Hazard3 RISC-V core.
+- David Kuder's [panovnc](https://github.com/dkgrizzly/panovnc) VNC (RFB) thin client.
 
 ## Information
 - Tim Jones's G2 reverse engineering [information](https://twj42.github.io/PanoLogicG2_ReverseEngineering/).
