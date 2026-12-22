@@ -1,5 +1,9 @@
 <a href="https://github.com/user-attachments/assets/89fb784e-0a72-4e0e-a901-8d12203afdf4"><img width="50%" alt="image" src="https://github.com/user-attachments/assets/89fb784e-0a72-4e0e-a901-8d12203afdf4" /></a>
 
+# Pano VGA Connector
+
+<img width="433" height="387" alt="image" src="https://github.com/user-attachments/assets/a1b1292f-eba7-4942-bfc7-0280f867c951" />
+
 |VGA Signal  | G1 Pano| VGA Monitor | PanoMan<br>[Joystick](https://github.com/skiphansen/pano_man#gpio-joystick-interface) |
 |--------|------|---------|----------|
 | red    | 1    | 1       | -        |
