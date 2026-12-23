@@ -38,7 +38,7 @@ into the projects logic.
 | DDC SDA  | 12   |        | 2: down   | Pano->PC<br>FTDI Yellow |
 | HSYNC   | 13   | 13       | -        |||
 | VSYNC   | 14   | 14       | -        | ||
-| DDC SCL | 15   | 3       | 1: up     | PC -> Pano<br>FTDI Orange |
+| DDC SCL | 15   |        | 1: up     | PC -> Pano<br>FTDI Orange |
 
 Notes
 1. DB9 pins 5,6, and 9 are N/C on the Joystick.
